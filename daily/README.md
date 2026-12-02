@@ -2,6 +2,10 @@
 
 [返回总索引](../README.md)
 
+## 2026-12-02
+
+- [AI 独立 Skill 热度双榜](2026-12-02/ai-skills-ranking.md)
+
 ## 2026-12-01
 
 - [AI 独立 Skill 热度双榜](2026-12-01/ai-skills-ranking.md)
