@@ -4,6 +4,7 @@
 
 ## 2026-12-02
 
+- [GitHub 整体与 AI 趋势](2026-12-02/github-trends.md)
 - [AI 独立 Skill 热度双榜](2026-12-02/ai-skills-ranking.md)
 
 ## 2026-12-01
