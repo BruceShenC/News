@@ -4,6 +4,7 @@
 
 ## 2026-12-02
 
+- [Agent 与大模型技术热点](2026-12-02/agent-model-tech.md)
 - [GitHub 整体与 AI 趋势](2026-12-02/github-trends.md)
 - [AI 独立 Skill 热度双榜](2026-12-02/ai-skills-ranking.md)
 
