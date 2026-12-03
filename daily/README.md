@@ -4,6 +4,7 @@
 
 ## 2026-12-03
 
+- [AI 独立 Skill 热度双榜](2026-12-03/ai-skills-ranking.md)
 - [Agent 与大模型技术热点](2026-12-03/agent-model-tech.md)
 
 ## 2026-12-02
