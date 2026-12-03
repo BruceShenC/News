@@ -2,6 +2,10 @@
 
 [返回总索引](../README.md)
 
+## 2026-12-03
+
+- [Agent 与大模型技术热点](2026-12-03/agent-model-tech.md)
+
 ## 2026-12-02
 
 - [大模型与 Agent 质量、测试与工程资讯](2026-12-02/llm-agent-quality.md)
