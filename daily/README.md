@@ -4,6 +4,7 @@
 
 ## 2026-12-05
 
+- [大模型与 Agent 质量、测试与工程资讯](2026-12-05/llm-agent-quality.md)
 - [Agent 与大模型技术热点](2026-12-05/agent-model-tech.md)
 
 ## 2026-12-04
