@@ -4,6 +4,7 @@
 
 按北京时间日期倒序排列。历史状态、Stars 和测试结论以各期注明的观察窗口为准。
 
+- [2026-12-06](../../daily/2026-12-06/llm-agent-quality.md)
 - [2026-12-05](../../daily/2026-12-05/llm-agent-quality.md)
 - [2026-12-04](../../daily/2026-12-04/llm-agent-quality.md)
 - [2026-12-03](../../daily/2026-12-03/llm-agent-quality.md)
