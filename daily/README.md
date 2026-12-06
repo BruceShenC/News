@@ -2,6 +2,10 @@
 
 [返回总索引](../README.md)
 
+## 2026-12-06
+
+- [GitHub 整体与 AI 趋势](2026-12-06/github-trends.md)
+
 ## 2026-12-05
 
 - [GitHub 整体与 AI 趋势](2026-12-05/github-trends.md)
