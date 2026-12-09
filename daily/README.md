@@ -2,6 +2,10 @@
 
 [返回总索引](../README.md)
 
+## 2026-12-09
+
+- [GitHub 整体与 AI 趋势](2026-12-09/github-trends.md)
+
 ## 2026-12-08
 
 - [Agent 与大模型技术热点](2026-12-08/agent-model-tech.md)
