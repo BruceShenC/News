@@ -4,6 +4,7 @@
 
 ## 2026-12-14
 
+- [GitHub 整体与 AI 趋势](2026-12-14/github-trends.md)
 - [大模型与 Agent 质量、测试与工程资讯](2026-12-14/llm-agent-quality.md)
 - [AI 独立 Skill 热度双榜](2026-12-14/ai-skills-ranking.md)
 
