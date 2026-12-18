@@ -2,6 +2,10 @@
 
 [返回总索引](../README.md)
 
+## 2026-12-18
+
+- [大模型与 Agent 质量、测试与工程资讯](2026-12-18/llm-agent-quality.md)
+
 ## 2026-12-17
 
 - [AI 独立 Skill 热度双榜](2026-12-17/ai-skills-ranking.md)
