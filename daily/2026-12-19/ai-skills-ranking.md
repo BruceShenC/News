@@ -19,14 +19,14 @@
 
 ## 近 7 日 Stars 净增｜8 个可比样本
 
-对照 [12 月 12 日约 08:59](https://github.com/BruceShenC/News/blob/main/daily/2026-12-12/ai-skills-ranking.md)，间隔约 **7 天 5 分钟**。同一仓库 ID 的两个整数相减，包含取消 Star；不是 Trending 或安装量。Cloudflare Security Audit、I Have ADHD、Book to Skill 期初只有约数，不混排。
+对照 [12 月 12 日约 08:59](https://github.com/BruceShenC/News/blob/main/daily/2026-12-12/ai-skills-ranking.md)，间隔约 **7 天 5 分钟**。同一仓库 ID 的两个整数相减，包含取消 Star；同增量按相对期初的增幅排序；不是 Trending 或安装量。Cloudflare Security Audit、I Have ADHD、Book to Skill 期初只有约数，不混排。
 
 1. [Impeccable](https://github.com/pbakaus/impeccable)：125,436 → 128,165，**+2,729**
 2. [Humanizer](https://github.com/blader/humanizer)：79,596 → 82,185，**+2,589**
 3. [ICM Architect](https://github.com/RinDig/icm-architect)：11,295 → 13,461，**+2,166**。把工作拆成文件、步骤和状态；研发、QA；支持 Skill 与文件读取的宿主。
 4. [Last30Days](https://github.com/mvanhorn/last30days-skill)：83,548 → 85,668，**+2,120**
-5. [Karpathy Guidelines](https://github.com/multica-ai/andrej-karpathy-skills)：240,079 → 241,914，**+1,835**
-6. [Hallmark](https://github.com/Nutlope/hallmark)：69,475 → 71,310，**+1,835**
+5. [Hallmark](https://github.com/Nutlope/hallmark)：69,475 → 71,310，**+1,835**
+6. [Karpathy Guidelines](https://github.com/multica-ai/andrej-karpathy-skills)：240,079 → 241,914，**+1,835**
 7. [Diagram Design](https://github.com/cathrynlavery/diagram-design)：81,545 → 82,870，**+1,325**
 8. [归藏 PPT](https://github.com/op7418/guizang-ppt-skill)：31,216 → 31,489，**+273**
 
