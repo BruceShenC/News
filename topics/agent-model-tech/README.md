@@ -4,6 +4,7 @@
 
 按北京时间日期倒序排列。历史状态、Stars 和测试结论以各期注明的观察窗口为准。
 
+- [2026-12-19](../../daily/2026-12-19/agent-model-tech.md)
 - [2026-12-18](../../daily/2026-12-18/agent-model-tech.md)
 - [2026-12-17](../../daily/2026-12-17/agent-model-tech.md)
 - [2026-12-16](../../daily/2026-12-16/agent-model-tech.md)
