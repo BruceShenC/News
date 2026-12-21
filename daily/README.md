@@ -2,6 +2,10 @@
 
 [返回总索引](../README.md)
 
+## 2026-12-21
+
+- [GitHub 整体与 AI 趋势](2026-12-21/github-trends.md)
+
 ## 2026-12-20
 
 - [AI 独立 Skill 热度双榜](2026-12-20/ai-skills-ranking.md)
