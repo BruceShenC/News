@@ -4,6 +4,7 @@
 
 ## 2026-12-22
 
+- [AI 独立 Skill 热度双榜](2026-12-22/ai-skills-ranking.md)
 - [大模型与 Agent 质量、测试与工程资讯](2026-12-22/llm-agent-quality.md)
 - [GitHub 整体与 AI 趋势](2026-12-22/github-trends.md)
 
