@@ -1,6 +1,6 @@
 # AI 独立 Skill 热度双榜｜2026-12-27
 
-**7 日净增前三：Impeccable +2,750、Humanizer +2,165、ICM Architect +2,029。** 总榜前十顺序不变。Last30Days 在今天的近 7 日窗口升到第 4，不等于单日加速。
+**7 日净增前三：Impeccable +2,750、Humanizer +2,165、ICM Architect +2,029。** 总榜前十顺序不变。7 日榜前三名次也不变；近 24 小时前三中，Last30Days 超过 Humanizer。
 
 北京时间约 08:58 从 [GitHub 仓库详情 API](https://api.github.com/repos/pbakaus/impeccable)复查上期 11 个合格独立 Skill。沿用固定样本，没有进行全站穷尽搜索；Taste、女娲、Archify 不纳入单 Skill 排名。
 
